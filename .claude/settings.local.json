@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(find \"/Users/mac/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/9f24cabd-0735-42cd-aa19-277eb977f64d/4be0a8ff-099b-4183-9d68-1c59069cdfc8/skills/rn-app-planner-workspace\" -type f | sort)"
+    ]
+  }
+}
